@@ -99,7 +99,7 @@ simplejson==3.17.6
 six==1.11.0
 slugify==0.0.1
 SQLAlchemy==2.0.22
-sqlparse==0.4.4
+sqlparse==0.6.0
 stack-data==0.1.4
 toml==0.10.2
 tomli==1.2.3
