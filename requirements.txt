@@ -79,7 +79,7 @@ pycryptodome==3.9.7
 PyExecJS==1.5.1
 pyflakes==2.1.1
 Pygments==2.7.4
-pylint==2.2.2
+pylint==4.0.9
 pyparsing==2.2.0
 pytest==6.2.2
 pytest-cov==2.11.1
